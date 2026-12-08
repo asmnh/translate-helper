@@ -1,5 +1,4 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
 import chai, { expect } from "chai";
 import spies from "chai-spies";
 import { shallowMount, VueWrapper } from "@vue/test-utils";

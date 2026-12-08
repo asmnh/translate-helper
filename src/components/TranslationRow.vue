@@ -19,7 +19,8 @@
 
 <script lang="ts">
 import State from "@/state";
-import { defineComponent, inject, reactive } from "vue";
+import type { TT } from "@/state/translations";
+import { defineComponent, inject, reactive, type PropType } from "vue";
 
 export default defineComponent({
   setup(props) {
@@ -51,11 +52,11 @@ export default defineComponent({
   },
   props: {
     item: {
-      type: Object,
+      type: Object as PropType<TT>,
       required: true,
     },
     languages: {
-      type: Array,
+      type: Array as PropType<string[]>,
       required: true,
     },
   },

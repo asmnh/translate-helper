@@ -39,7 +39,7 @@
       <label for="languages"
         >Languages <button @click="addLanguage">Add</button></label
       >
-      <div v-for="lang in languages" :key="lang">
+      <div v-for="(lang, index) in languages" :key="index">
         <input type="text" v-model="lang.name" />
         <button @click="removeLang(lang.name)">X</button>
       </div>
