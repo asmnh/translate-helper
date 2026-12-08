@@ -26,10 +26,10 @@ npm run build
 npm run test:unit
 ```
 
-### Lints and fixes files
+### Lints source and tests
 ```
 npm run lint
 ```
 
 ### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+See [Configuration Reference](https://vite.dev/config/).
